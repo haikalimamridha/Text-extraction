@@ -1,0 +1,12 @@
+opencv-python>=4.10.0
+numpy>=2.0.0
+pandas>=2.2.0
+matplotlib>=3.9.0
+Pillow>=10.0.0
+rapidocr-onnxruntime>=1.2.3
+onnxruntime>=1.19.0
+jupyterlab>=4.2.0
+notebook>=7.2.0
+ipykernel>=6.29.0
+nbformat>=5.10.0
+nbclient>=0.10.0

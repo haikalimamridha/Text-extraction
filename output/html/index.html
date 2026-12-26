@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Demo Gallery — Layout Aware Text Extraction</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #020617; color: #f8fafc; font-family: 'Inter', system-ui, sans-serif; height: 100vh; display: flex; flex-direction: column; }
+    header {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+      padding: 10px 20px; background: #0f172a; border-bottom: 1px solid #1e293b; gap: 12px;
+    }
+    .brand { font-size: 15px; font-weight: 700; color: #38bdf8; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab-btn {
+      background: #1e293b; color: #cbd5e1; border: 1px solid #334155;
+      padding: 6px 14px; border-radius: 6px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .tab-btn:hover { background: #334155; }
+    .tab-btn.active { background: #2563eb; border-color: #3b82f6; color: #ffffff; }
+    iframe { flex: 1; width: 100%; border: none; background: #0f172a; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Layout Aware Text Extraction — Interactive HTML Slides</div>
+    <div class="tabs">
+      <button class="tab-btn active" onclick="loadSlide('slide_01.html', this)">Slide 01 (3 Blocks)</button>
+      <button class="tab-btn " onclick="loadSlide('slide_02.html', this)">Slide 02 (4 Blocks)</button>
+      <button class="tab-btn " onclick="loadSlide('slide_03.html', this)">Slide 03 (7 Blocks)</button>
+      <button class="tab-btn " onclick="loadSlide('slide_04.html', this)">Slide 04 (7 Blocks)</button>
+      <button class="tab-btn " onclick="loadSlide('slide_05.html', this)">Slide 05 (4 Blocks)</button>
+    </div>
+  </header>
+  <iframe id="viewer" src="slide_01.html"></iframe>
+  <script>
+    function loadSlide(file, btn) {
+      document.getElementById('viewer').src = file;
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+  </script>
+</body>
+</html>
