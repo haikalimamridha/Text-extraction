@@ -1,4 +1,4 @@
-# Layout Aware Text Extraction (Computer Vision) — Bagian B
+# Layout Aware Text Extraction (Computer Vision)
 
 Implementasi *end-to-end* pipeline **Layout Aware Text Extraction** menggunakan **Python & Jupyter Notebook** untuk mengonversi gambar slide presentasi menjadi halaman **HTML/CSS interaktif**, di mana elemen teks dipisahkan secara bersih dari elemen *background*.
 
